@@ -17,13 +17,13 @@ NB : Make sure you version lock react to the version that react-native uses. Som
 
 Install the tools that we need in order to do our tests.
 
-`$ npm install --save-dev mocha chai sinon enzyme istanbul`
+`$ npm install --save-dev mocha chai sinon enzyme istanbul@1.0.0-alpha.2`
 
 1. Mocha : A test framework for javascript.
 1. Chai : An assertion library.
 1. Sinon : A library containing helpers to mock/spy during tests. Also supports http mocking.
 1. Enzyme : A utility library to help us with shallow rendering of react components so that we can test their structure and functionality without the need to render the DOM or in our case the native views.
-1. Istanbul : Used to generate code coverage reports.
+1. Istanbul : Used to generate code coverage reports. The version compatible with es6 at the time of writing is `1.0.0-alpha.2`
 
 I would recommend reading up on the basics of how each of these libraries should be used and how to use them.
 
