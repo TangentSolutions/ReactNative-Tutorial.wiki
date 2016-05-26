@@ -60,6 +60,7 @@ Before we create any configuration files make sure that your `package.json` look
     "istanbul": "^1.0.0-alpha.2",
     "mocha": "^2.5.2",
     "react-native-mock": "^0.2.0",
+    "react-dom": "15.0.2",
     "sinon": "^1.17.4"
   }
 }
