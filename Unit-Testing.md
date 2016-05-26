@@ -12,7 +12,7 @@ Follow the guide on : https://facebook.github.io/react-native/releases/next/docs
 
 ## Step 2
 
-NB : Make sure you version lock react to the version that react-native uses. Some of the following dependencies might override it with a newer version. Only add the ^ back to react when updating react-native.
+> NB : Make sure you version lock react to the version that react-native uses. Some of the following dependencies might override it with a newer version. Only add the ^ back to react when updating react-native.
 
 
 Install the tools that we need in order to do our tests.
