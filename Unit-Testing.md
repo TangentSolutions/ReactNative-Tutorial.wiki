@@ -31,7 +31,7 @@ I would recommend reading up on the basics of how each of these libraries should
 
 Install the requirements to mock out react-native components.
 
-`$ npm install react-native-mock`
+`$ npm install react-dom react-native-mock`
 
 This is a 3rd party library, it may not contain all the desired mocks but will act as a good foundation to start testing your components. Any additional required mocks should be added manually.
 
