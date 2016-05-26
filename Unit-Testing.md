@@ -2,7 +2,7 @@
 
 This is a short guide on how to get started with react-native and unit tests.
 
-We face multiple difficulties that are not easy to overcome without some handy tools and utilities. This wiki is intended to guide you through everything we need in order to set up unit testing with react-native.
+We face multiple difficulties that are not easy to overcome without some handy tools and utilities. This short guide is intended to guide you through everything we need in order to set up unit testing with react-native.
 
 ## Step 1
 
