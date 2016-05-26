@@ -30,8 +30,9 @@ I would recommend reading up on the basics of how each of these libraries should
 ## Step 3
 
 Install the requirements to mock out react-native components.
+Replace XXX with the version of react used with react-native. i.e. `15.0.2`
 
-`$ npm install --save-dev react-dom react-native-mock`
+`$ npm install --save-dev react-dom@XXX react-native-mock`
 
 This is a 3rd party library, it may not contain all the desired mocks but will act as a good foundation to start testing your components. Any additional required mocks should be added manually.
 
